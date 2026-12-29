@@ -21,10 +21,6 @@ ALLOWED_ORIGINS = [
     "https://planerhub-d731e.firebaseapp.com",
     "https://concrete.ch",
     "https://www.concrete.ch",
-    "https://beta-16080.web.app",
-    "https://beta-16080.firebaseapp.com",
-    "https://concrete-beta-2026.web.app",
-    "https://concrete-beta-2026.firebaseapp.com",
 ]
 
 CORS_METHODS = ["GET", "POST", "OPTIONS"]
